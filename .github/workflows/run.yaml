@@ -42,7 +42,7 @@ jobs:
 
       # 设置 py3.8 环境
       - name: 🚀 Set up Python 3.x
-        uses: actions/setup-python@v3
+        uses: actions/setup-python@v5
         with:
           python-version: '3.8'
       
