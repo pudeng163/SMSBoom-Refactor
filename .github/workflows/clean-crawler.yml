@@ -6,9 +6,13 @@ name: Check In
 # 📌 操作方法 / How to use:
 #   1. 点击 "Run workflow" 按钮 / Click "Run workflow" button
 #   2. 每 7 天内至少运行一次 / Run at least once every 7 days
+#   3. 新增：自动每 3 天执行一次（UTC 时间）
 
 on:
   workflow_dispatch:
+  schedule:
+    # cron: 分 时 日 月 星期；`*/3` 代表每 3 天一次，UTC 0 点
+    - cron: '0 0 */3 * *'
 
 jobs:
   del_runs:
